@@ -1,24 +1,31 @@
 # Medical AI Paper Reviews
 
-A collection of structured reviews of research papers in medical artificial intelligence and biomedical informatics.
+Structured research reading in medical artificial intelligence and biomedical informatics by Minjae Cho, an undergraduate at Seoul National University.
 
-## Research Topics
+## Scope
 
-- Medical Image Analysis
-- Computational Pathology
-- Biomedical Signal Processing
-- Clinical Natural Language Processing
-- Multimodal Medical AI
+Medical image analysis, computational pathology, biomedical signal processing, clinical natural language processing, and multimodal medical AI.
 
-## Review Structure
+## Review workflow
 
-Each paper review includes:
+1. Copy `templates/review.md` into `reviews/year-first-author-topic.md`.
+2. Verify the citation against the original paper and link the version reviewed.
+3. Record study population, data provenance, split unit, baselines, metrics, uncertainty, and limitations with page or table references.
+4. Distinguish author-reported results from independently executed experiments.
+5. Add the completed review to the index below.
 
-1. Paper Information
-2. Research Background
-3. Research Question
-4. Methodology
-5. Experimental Results
-6. Strengths and Limitations
-7. Personal Insights
-8. Potential Research Directions
+## Review index
+
+No completed reviews have been added yet.
+
+## Reproduction workflow
+
+Record the source commit, environment, data access terms, split identifiers, random seeds, command, and outputs. Evaluate patient overlap and external validation before interpreting clinical relevance. Keep identifiable clinical records out of this repository.
+
+## Topic roadmap
+
+- Signal processing and ECG baselines
+- Patient-level evaluation and dataset shift
+- Medical imaging and multimodal representation learning
+
+Topics are planned reading directions. Completed work will appear in the review index.
